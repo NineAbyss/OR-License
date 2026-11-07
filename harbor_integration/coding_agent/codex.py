@@ -5,8 +5,13 @@ from pathlib import PurePosixPath
 from harbor.agents.installed.base import CliFlag
 from harbor.agents.installed.codex import Codex as HarborCodex
 
+from .prompt_stdin import PromptStdinMixin
 
-class Codex(HarborCodex):
+
+class Codex(PromptStdinMixin, HarborCodex):
+    _stdin_launch = "codex exec "
+    _stdin_output = "/logs/agent/codex.txt"
+    _stdin_argument = "-- - "
 
     _REMOTE_CODEX_HOME = PurePosixPath("/home/agent/.codex")
 

@@ -21,6 +21,11 @@ def missing_paths(root: Path, *, finance: bool) -> list[str]:
     required = [f"tasks/sharedbike_shared/observations/{name}.parquet" for name in ("static", "rolling", "online")]
     if finance:
         required += ["datasets/portfolio_offline/data/snapshot", ".asof/packs"]
+        required += [
+            "datasets/portfolio_offline/data/scores/enhanced_index/xgb_v6_ei2000_single_s3r59.feather",
+            "datasets/portfolio_offline/data/scores/neutral/xgb_rolling_comb_neu500_21_static_daily.feather",
+            "datasets/portfolio_offline/src/quant_pro/resources/gurobi_mip_soc/default_xgbv6_zscore_p300_cap015/xgb_v6_ei2000_single_s3r59_daily_zscore.feather",
+        ]
         required += [f".asof/split_{name}.json" for name in ("20_enhanced_index", "21_longshort", "22_sif")]
     return [path for path in required if not (root / path).exists()]
 

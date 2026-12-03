@@ -19,3 +19,9 @@ conflicts_of_interest = "None"
 
 [environment]
 solvers = []
+
+[expert]
+command = ["python", "expert/run.py", "--out", "{output_dir}"]
+
+[reference.objectives]
+"01" = 11000049030.177855

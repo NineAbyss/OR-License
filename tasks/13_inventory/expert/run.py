@@ -80,7 +80,7 @@ def main() -> int:
         "--testdata", type=Path, default=TASK_ROOT / "problem/input/testdata/01.json"
     )
     parser.add_argument("--out", type=Path, default=Path.cwd() / "inventory_expert_output")
-    parser.add_argument("--report", type=Path, default=Path.cwd() / "inventory_expert_output/calibration.json")
+    parser.add_argument("--report", type=Path, help="Calibration report (default: <out>/calibration.json)")
     args = parser.parse_args()
 
     testdata = json.loads(args.testdata.read_text(encoding="utf-8"))
@@ -124,7 +124,9 @@ def main() -> int:
         "headroom_vs_incumbent": 1.0
         - tuned_score["holding_cost"] / incumbent_score["holding_cost"],
     }
-    args.report.write_text(
+    report_path = args.report if args.report is not None else args.out / "calibration.json"
+    report_path.parent.mkdir(parents=True, exist_ok=True)
+    report_path.write_text(
         json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
     print(

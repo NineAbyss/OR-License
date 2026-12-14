@@ -20,7 +20,7 @@ body:
     id: setting
     attributes:
       label: Business setting · 业务场景
-      description: Who the client is, what they plan, how often, and what a plan is used for. · 客户是谁、规划什么、多久规划一次、方案用来做什么。
+      description: Describe the real client and their actual requirements without naming them if confidential. · 说明真实客户及其实际需求；若身份保密，无需提供名称。
     validations:
       required: true
   - type: textarea
@@ -48,14 +48,14 @@ body:
     id: data
     attributes:
       label: Instances and release rights · 实例与发布权利
-      description: Source, number and size of instances, anonymization, and your right to publish them under Apache-2.0. · 实例的来源、数量和规模，匿名化方式，以及你以 Apache-2.0 发布它们的权利。
+      description: Describe the actual operating records, instance count and size, de-identification, and rights to release under Apache-2.0. Synthetic and simulated instances are not eligible. · 说明实际运营记录来源、实例数量和规模、脱敏方式，以及按 Apache-2.0 发布的权利。不接受合成或模拟生成的实例。
     validations:
       required: true
   - type: textarea
     id: reference
     attributes:
       label: Reference solution · 参考解
-      description: Method, solver, run time, and how good it is (bounds, best known solutions, comparison with practice). · 方法、求解器、运行时间，以及它的质量（界、已知最优解、与实际做法的比较）。
+      description: Describe the expert solution for the same case, its objective value, and how the client accepted it. Do not include confidential evidence here. · 说明同一案例的专家方案、目标值，以及客户如何认可该方案。不要在此公开保密材料。
     validations:
       required: true
   - type: textarea

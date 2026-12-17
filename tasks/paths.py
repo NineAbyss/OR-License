@@ -56,6 +56,7 @@ TASKS: tuple[str, ...] = (
     "29_sharedbike_cvar_e2e",
     "30_sharedbike_dro_e2e",
     "31_sharedbike_robust_e2e",
+    "32_energy_station",
 )
 
 

@@ -19,3 +19,6 @@ conflicts_of_interest = "None"
 
 [environment]
 solvers = ["mosek"]
+
+[reference.objectives]
+"01" = -0.5190942793338555

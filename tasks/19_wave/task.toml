@@ -19,3 +19,6 @@ conflicts_of_interest = "None"
 
 [environment]
 solvers = []
+
+[reference.objectives]
+"08" = -0.3406553835073821

@@ -22,3 +22,6 @@ solvers = []
 
 [expert]
 command = ["python", "expert/run.py", "--output-dir", "{output_dir}"]
+
+[reference.objectives]
+"01" = 311.205

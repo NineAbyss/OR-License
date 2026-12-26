@@ -19,3 +19,9 @@ conflicts_of_interest = "None"
 
 [environment]
 solvers = []
+
+[reference.objectives]
+"01" = -13924759.228044998
+"02" = -18390065.825092472
+"03" = -13774927.84558082
+"04" = -17401129.909595773

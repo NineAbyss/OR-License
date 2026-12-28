@@ -1,0 +1,204 @@
+{
+  "case_id": "03_fab_5tools_4products_9shifts",
+  "num_shifts": 9,
+  "num_tools": 5,
+  "num_products": 4,
+  "qual_expiry_shifts": 4,
+  "max_concurrent_pm": 2,
+  "max_stocker_wafers": 165,
+  "peak_shift_surcharge_usd": [
+    175.0,
+    85.0,
+    340.0,
+    200.0,
+    95.0,
+    370.0,
+    185.0,
+    105.0,
+    295.0
+  ],
+  "tools": [
+    {
+      "tool_id": "LITHO_A",
+      "stage": "LITHO",
+      "eligible_products": [
+        "LOGIC_3N",
+        "SRAM_3N"
+      ],
+      "initial_qualified_products": [
+        "LOGIC_3N"
+      ],
+      "wafers_per_shift_cap": 95,
+      "min_lot_wafers": 15,
+      "qual_cost_usd": 1620.0,
+      "pm_wear_limit_wafers": 250,
+      "pm_duration_shifts": 2,
+      "pm_cost_usd": 3550.0,
+      "initial_wear_wafers": 165,
+      "operating_cost_usd_per_wafer": 42.0
+    },
+    {
+      "tool_id": "LITHO_B",
+      "stage": "LITHO",
+      "eligible_products": [
+        "SRAM_3N",
+        "GPU_HBM"
+      ],
+      "initial_qualified_products": [
+        "SRAM_3N",
+        "GPU_HBM"
+      ],
+      "wafers_per_shift_cap": 90,
+      "min_lot_wafers": 15,
+      "qual_cost_usd": 1480.0,
+      "pm_wear_limit_wafers": 340,
+      "pm_duration_shifts": 2,
+      "pm_cost_usd": 3200.0,
+      "initial_wear_wafers": 70,
+      "operating_cost_usd_per_wafer": 48.0
+    },
+    {
+      "tool_id": "LITHO_C",
+      "stage": "LITHO",
+      "eligible_products": [
+        "GPU_HBM",
+        "AUTO_MCU"
+      ],
+      "initial_qualified_products": [
+        "AUTO_MCU"
+      ],
+      "wafers_per_shift_cap": 85,
+      "min_lot_wafers": 15,
+      "qual_cost_usd": 1410.0,
+      "pm_wear_limit_wafers": 320,
+      "pm_duration_shifts": 2,
+      "pm_cost_usd": 3050.0,
+      "initial_wear_wafers": 60,
+      "operating_cost_usd_per_wafer": 53.0
+    },
+    {
+      "tool_id": "ETCH_1",
+      "stage": "ETCH",
+      "eligible_products": [
+        "LOGIC_3N",
+        "SRAM_3N",
+        "AUTO_MCU"
+      ],
+      "initial_qualified_products": [
+        "LOGIC_3N",
+        "SRAM_3N"
+      ],
+      "wafers_per_shift_cap": 105,
+      "min_lot_wafers": 14,
+      "qual_cost_usd": 1050.0,
+      "pm_wear_limit_wafers": 280,
+      "pm_duration_shifts": 2,
+      "pm_cost_usd": 2350.0,
+      "initial_wear_wafers": 175,
+      "operating_cost_usd_per_wafer": 27.0
+    },
+    {
+      "tool_id": "ETCH_2",
+      "stage": "ETCH",
+      "eligible_products": [
+        "SRAM_3N",
+        "GPU_HBM",
+        "AUTO_MCU"
+      ],
+      "initial_qualified_products": [
+        "GPU_HBM",
+        "AUTO_MCU"
+      ],
+      "wafers_per_shift_cap": 100,
+      "min_lot_wafers": 14,
+      "qual_cost_usd": 960.0,
+      "pm_wear_limit_wafers": 360,
+      "pm_duration_shifts": 2,
+      "pm_cost_usd": 2100.0,
+      "initial_wear_wafers": 75,
+      "operating_cost_usd_per_wafer": 33.0
+    }
+  ],
+  "products": [
+    {
+      "product_id": "LOGIC_3N",
+      "reticle_id": "RET_EUV1",
+      "initial_wip_wafers": 44,
+      "initial_fg_wafers": 48,
+      "end_safety_stock_wafers": 24,
+      "demand_wafers": [
+        18,
+        14,
+        24,
+        18,
+        26,
+        16,
+        24,
+        18,
+        22
+      ],
+      "wip_holding_usd_per_wafer_shift": 3.8,
+      "fg_holding_usd_per_wafer_shift": 5.6
+    },
+    {
+      "product_id": "SRAM_3N",
+      "reticle_id": "RET_EUV1",
+      "initial_wip_wafers": 34,
+      "initial_fg_wafers": 40,
+      "end_safety_stock_wafers": 18,
+      "demand_wafers": [
+        12,
+        18,
+        14,
+        20,
+        12,
+        20,
+        14,
+        18,
+        16
+      ],
+      "wip_holding_usd_per_wafer_shift": 3.2,
+      "fg_holding_usd_per_wafer_shift": 4.8
+    },
+    {
+      "product_id": "GPU_HBM",
+      "reticle_id": "RET_EUV2",
+      "initial_wip_wafers": 40,
+      "initial_fg_wafers": 44,
+      "end_safety_stock_wafers": 26,
+      "demand_wafers": [
+        14,
+        16,
+        22,
+        16,
+        24,
+        18,
+        22,
+        18,
+        22
+      ],
+      "wip_holding_usd_per_wafer_shift": 5.0,
+      "fg_holding_usd_per_wafer_shift": 7.4
+    },
+    {
+      "product_id": "AUTO_MCU",
+      "reticle_id": "RET_DUV1",
+      "initial_wip_wafers": 30,
+      "initial_fg_wafers": 36,
+      "end_safety_stock_wafers": 18,
+      "demand_wafers": [
+        10,
+        16,
+        12,
+        18,
+        14,
+        18,
+        14,
+        16,
+        16
+      ],
+      "wip_holding_usd_per_wafer_shift": 2.9,
+      "fg_holding_usd_per_wafer_shift": 4.3
+    }
+  ]
+}

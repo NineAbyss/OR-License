@@ -1,0 +1,161 @@
+{
+  "case_id": "01_fab_4tools_3products_8shifts",
+  "num_shifts": 8,
+  "num_tools": 4,
+  "num_products": 3,
+  "qual_expiry_shifts": 3,
+  "max_concurrent_pm": 1,
+  "max_stocker_wafers": 125,
+  "peak_shift_surcharge_usd": [
+    140.0,
+    80.0,
+    310.0,
+    175.0,
+    95.0,
+    340.0,
+    160.0,
+    110.0
+  ],
+  "tools": [
+    {
+      "tool_id": "LITHO_A",
+      "stage": "LITHO",
+      "eligible_products": [
+        "LOGIC_5N",
+        "SRAM_5N",
+        "AI_ACCEL"
+      ],
+      "initial_qualified_products": [
+        "LOGIC_5N"
+      ],
+      "wafers_per_shift_cap": 80,
+      "min_lot_wafers": 15,
+      "qual_cost_usd": 1450.0,
+      "pm_wear_limit_wafers": 210,
+      "pm_duration_shifts": 2,
+      "pm_cost_usd": 3100.0,
+      "initial_wear_wafers": 145,
+      "operating_cost_usd_per_wafer": 41.0
+    },
+    {
+      "tool_id": "LITHO_B",
+      "stage": "LITHO",
+      "eligible_products": [
+        "LOGIC_5N",
+        "SRAM_5N",
+        "AI_ACCEL"
+      ],
+      "initial_qualified_products": [
+        "SRAM_5N",
+        "AI_ACCEL"
+      ],
+      "wafers_per_shift_cap": 75,
+      "min_lot_wafers": 15,
+      "qual_cost_usd": 1320.0,
+      "pm_wear_limit_wafers": 260,
+      "pm_duration_shifts": 2,
+      "pm_cost_usd": 2950.0,
+      "initial_wear_wafers": 55,
+      "operating_cost_usd_per_wafer": 46.5
+    },
+    {
+      "tool_id": "ETCH_1",
+      "stage": "ETCH",
+      "eligible_products": [
+        "LOGIC_5N",
+        "SRAM_5N",
+        "AI_ACCEL"
+      ],
+      "initial_qualified_products": [
+        "LOGIC_5N",
+        "SRAM_5N"
+      ],
+      "wafers_per_shift_cap": 85,
+      "min_lot_wafers": 12,
+      "qual_cost_usd": 980.0,
+      "pm_wear_limit_wafers": 225,
+      "pm_duration_shifts": 2,
+      "pm_cost_usd": 2150.0,
+      "initial_wear_wafers": 140,
+      "operating_cost_usd_per_wafer": 27.5
+    },
+    {
+      "tool_id": "ETCH_2",
+      "stage": "ETCH",
+      "eligible_products": [
+        "SRAM_5N",
+        "AI_ACCEL"
+      ],
+      "initial_qualified_products": [
+        "AI_ACCEL"
+      ],
+      "wafers_per_shift_cap": 80,
+      "min_lot_wafers": 12,
+      "qual_cost_usd": 910.0,
+      "pm_wear_limit_wafers": 280,
+      "pm_duration_shifts": 2,
+      "pm_cost_usd": 1980.0,
+      "initial_wear_wafers": 60,
+      "operating_cost_usd_per_wafer": 31.5
+    }
+  ],
+  "products": [
+    {
+      "product_id": "LOGIC_5N",
+      "reticle_id": "RET_ALPHA",
+      "initial_wip_wafers": 35,
+      "initial_fg_wafers": 42,
+      "end_safety_stock_wafers": 24,
+      "demand_wafers": [
+        18,
+        12,
+        26,
+        16,
+        28,
+        14,
+        24,
+        20
+      ],
+      "wip_holding_usd_per_wafer_shift": 3.5,
+      "fg_holding_usd_per_wafer_shift": 5.2
+    },
+    {
+      "product_id": "SRAM_5N",
+      "reticle_id": "RET_ALPHA",
+      "initial_wip_wafers": 28,
+      "initial_fg_wafers": 36,
+      "end_safety_stock_wafers": 18,
+      "demand_wafers": [
+        10,
+        20,
+        12,
+        22,
+        14,
+        20,
+        14,
+        18
+      ],
+      "wip_holding_usd_per_wafer_shift": 3.1,
+      "fg_holding_usd_per_wafer_shift": 4.6
+    },
+    {
+      "product_id": "AI_ACCEL",
+      "reticle_id": "RET_BETA",
+      "initial_wip_wafers": 32,
+      "initial_fg_wafers": 36,
+      "end_safety_stock_wafers": 24,
+      "demand_wafers": [
+        12,
+        14,
+        20,
+        16,
+        24,
+        18,
+        22,
+        20
+      ],
+      "wip_holding_usd_per_wafer_shift": 4.8,
+      "fg_holding_usd_per_wafer_shift": 6.9
+    }
+  ]
+}

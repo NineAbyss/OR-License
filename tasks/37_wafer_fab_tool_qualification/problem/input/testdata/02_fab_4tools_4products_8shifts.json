@@ -1,0 +1,183 @@
+{
+  "case_id": "02_fab_4tools_4products_8shifts",
+  "num_shifts": 8,
+  "num_tools": 4,
+  "num_products": 4,
+  "qual_expiry_shifts": 3,
+  "max_concurrent_pm": 1,
+  "max_stocker_wafers": 145,
+  "peak_shift_surcharge_usd": [
+    155.0,
+    80.0,
+    325.0,
+    190.0,
+    90.0,
+    360.0,
+    165.0,
+    115.0
+  ],
+  "tools": [
+    {
+      "tool_id": "LITHO_A",
+      "stage": "LITHO",
+      "eligible_products": [
+        "LOGIC_5N",
+        "SRAM_5N",
+        "RF_MIX"
+      ],
+      "initial_qualified_products": [
+        "LOGIC_5N",
+        "RF_MIX"
+      ],
+      "wafers_per_shift_cap": 95,
+      "min_lot_wafers": 15,
+      "qual_cost_usd": 1480.0,
+      "pm_wear_limit_wafers": 250,
+      "pm_duration_shifts": 2,
+      "pm_cost_usd": 3250.0,
+      "initial_wear_wafers": 165,
+      "operating_cost_usd_per_wafer": 40.0
+    },
+    {
+      "tool_id": "LITHO_B",
+      "stage": "LITHO",
+      "eligible_products": [
+        "SRAM_5N",
+        "AI_ACCEL",
+        "RF_MIX"
+      ],
+      "initial_qualified_products": [
+        "SRAM_5N",
+        "AI_ACCEL"
+      ],
+      "wafers_per_shift_cap": 90,
+      "min_lot_wafers": 15,
+      "qual_cost_usd": 1360.0,
+      "pm_wear_limit_wafers": 320,
+      "pm_duration_shifts": 2,
+      "pm_cost_usd": 2980.0,
+      "initial_wear_wafers": 65,
+      "operating_cost_usd_per_wafer": 47.0
+    },
+    {
+      "tool_id": "ETCH_1",
+      "stage": "ETCH",
+      "eligible_products": [
+        "LOGIC_5N",
+        "SRAM_5N",
+        "RF_MIX"
+      ],
+      "initial_qualified_products": [
+        "LOGIC_5N",
+        "SRAM_5N"
+      ],
+      "wafers_per_shift_cap": 100,
+      "min_lot_wafers": 12,
+      "qual_cost_usd": 990.0,
+      "pm_wear_limit_wafers": 270,
+      "pm_duration_shifts": 2,
+      "pm_cost_usd": 2200.0,
+      "initial_wear_wafers": 170,
+      "operating_cost_usd_per_wafer": 26.5
+    },
+    {
+      "tool_id": "ETCH_2",
+      "stage": "ETCH",
+      "eligible_products": [
+        "SRAM_5N",
+        "AI_ACCEL",
+        "RF_MIX"
+      ],
+      "initial_qualified_products": [
+        "AI_ACCEL",
+        "RF_MIX"
+      ],
+      "wafers_per_shift_cap": 95,
+      "min_lot_wafers": 12,
+      "qual_cost_usd": 920.0,
+      "pm_wear_limit_wafers": 340,
+      "pm_duration_shifts": 2,
+      "pm_cost_usd": 2020.0,
+      "initial_wear_wafers": 70,
+      "operating_cost_usd_per_wafer": 32.0
+    }
+  ],
+  "products": [
+    {
+      "product_id": "LOGIC_5N",
+      "reticle_id": "RET_ALPHA",
+      "initial_wip_wafers": 38,
+      "initial_fg_wafers": 44,
+      "end_safety_stock_wafers": 22,
+      "demand_wafers": [
+        18,
+        12,
+        24,
+        16,
+        26,
+        14,
+        22,
+        18
+      ],
+      "wip_holding_usd_per_wafer_shift": 3.4,
+      "fg_holding_usd_per_wafer_shift": 5.1
+    },
+    {
+      "product_id": "SRAM_5N",
+      "reticle_id": "RET_ALPHA",
+      "initial_wip_wafers": 30,
+      "initial_fg_wafers": 38,
+      "end_safety_stock_wafers": 16,
+      "demand_wafers": [
+        10,
+        18,
+        12,
+        20,
+        12,
+        18,
+        14,
+        16
+      ],
+      "wip_holding_usd_per_wafer_shift": 3.0,
+      "fg_holding_usd_per_wafer_shift": 4.5
+    },
+    {
+      "product_id": "AI_ACCEL",
+      "reticle_id": "RET_BETA",
+      "initial_wip_wafers": 34,
+      "initial_fg_wafers": 40,
+      "end_safety_stock_wafers": 22,
+      "demand_wafers": [
+        14,
+        12,
+        20,
+        16,
+        22,
+        16,
+        20,
+        18
+      ],
+      "wip_holding_usd_per_wafer_shift": 4.6,
+      "fg_holding_usd_per_wafer_shift": 6.8
+    },
+    {
+      "product_id": "RF_MIX",
+      "reticle_id": "RET_BETA",
+      "initial_wip_wafers": 26,
+      "initial_fg_wafers": 32,
+      "end_safety_stock_wafers": 14,
+      "demand_wafers": [
+        10,
+        14,
+        10,
+        16,
+        12,
+        16,
+        12,
+        14
+      ],
+      "wip_holding_usd_per_wafer_shift": 2.8,
+      "fg_holding_usd_per_wafer_shift": 4.2
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "case_id": "04_fab_6tools_5products_9shifts",
+  "num_shifts": 9,
+  "num_tools": 6,
+  "num_products": 5,
+  "qual_expiry_shifts": 4,
+  "max_concurrent_pm": 2,
+  "max_stocker_wafers": 215,
+  "peak_shift_surcharge_usd": [
+    190.0,
+    90.0,
+    350.0,
+    215.0,
+    100.0,
+    385.0,
+    195.0,
+    115.0,
+    330.0
+  ],
+  "tools": [
+    {
+      "tool_id": "LITHO_A",
+      "stage": "LITHO",
+      "eligible_products": [
+        "LOGIC_3N",
+        "SRAM_3N"
+      ],
+      "initial_qualified_products": [
+        "LOGIC_3N"
+      ],
+      "wafers_per_shift_cap": 100,
+      "min_lot_wafers": 15,
+      "qual_cost_usd": 1700.0,
+      "pm_wear_limit_wafers": 280,
+      "pm_duration_shifts": 2,
+      "pm_cost_usd": 3750.0,
+      "initial_wear_wafers": 185,
+      "operating_cost_usd_per_wafer": 42.5
+    },
+    {
+      "tool_id": "LITHO_B",
+      "stage": "LITHO",
+      "eligible_products": [
+        "SRAM_3N",
+        "MODEM_5G"
+      ],
+      "initial_qualified_products": [
+        "SRAM_3N",
+        "MODEM_5G"
+      ],
+      "wafers_per_shift_cap": 95,
+      "min_lot_wafers": 15,
+      "qual_cost_usd": 1560.0,
+      "pm_wear_limit_wafers": 380,
+      "pm_duration_shifts": 2,
+      "pm_cost_usd": 3450.0,
+      "initial_wear_wafers": 75,
+      "operating_cost_usd_per_wafer": 47.5
+    },
+    {
+      "tool_id": "LITHO_C",
+      "stage": "LITHO",
+      "eligible_products": [
+        "GPU_HBM",
+        "AUTO_MCU"
+      ],
+      "initial_qualified_products": [
+        "GPU_HBM",
+        "AUTO_MCU"
+      ],
+      "wafers_per_shift_cap": 95,
+      "min_lot_wafers": 15,
+      "qual_cost_usd": 1490.0,
+      "pm_wear_limit_wafers": 360,
+      "pm_duration_shifts": 2,
+      "pm_cost_usd": 3280.0,
+      "initial_wear_wafers": 105,
+      "operating_cost_usd_per_wafer": 52.0
+    },
+    {
+      "tool_id": "ETCH_1",
+      "stage": "ETCH",
+      "eligible_products": [
+        "LOGIC_3N",
+        "SRAM_3N"
+      ],
+      "initial_qualified_products": [
+        "LOGIC_3N",
+        "SRAM_3N"
+      ],
+      "wafers_per_shift_cap": 105,
+      "min_lot_wafers": 14,
+      "qual_cost_usd": 1080.0,
+      "pm_wear_limit_wafers": 300,
+      "pm_duration_shifts": 2,
+      "pm_cost_usd": 2420.0,
+      "initial_wear_wafers": 190,
+      "operating_cost_usd_per_wafer": 27.5
+    },
+    {
+      "tool_id": "ETCH_2",
+      "stage": "ETCH",
+      "eligible_products": [
+        "GPU_HBM",
+        "MODEM_5G"
+      ],
+      "initial_qualified_products": [
+        "GPU_HBM",
+        "MODEM_5G"
+      ],
+      "wafers_per_shift_cap": 100,
+      "min_lot_wafers": 14,
+      "qual_cost_usd": 1010.0,
+      "pm_wear_limit_wafers": 390,
+      "pm_duration_shifts": 2,
+      "pm_cost_usd": 2220.0,
+      "initial_wear_wafers": 80,
+      "operating_cost_usd_per_wafer": 31.5
+    },
+    {
+      "tool_id": "ETCH_3",
+      "stage": "ETCH",
+      "eligible_products": [
+        "SRAM_3N",
+        "AUTO_MCU"
+      ],
+      "initial_qualified_products": [
+        "AUTO_MCU"
+      ],
+      "wafers_per_shift_cap": 95,
+      "min_lot_wafers": 14,
+      "qual_cost_usd": 960.0,
+      "pm_wear_limit_wafers": 370,
+      "pm_duration_shifts": 2,
+      "pm_cost_usd": 2120.0,
+      "initial_wear_wafers": 70,
+      "operating_cost_usd_per_wafer": 35.0
+    }
+  ],
+  "products": [
+    {
+      "product_id": "LOGIC_3N",
+      "reticle_id": "RET_EUV1",
+      "initial_wip_wafers": 46,
+      "initial_fg_wafers": 50,
+      "end_safety_stock_wafers": 26,
+      "demand_wafers": [
+        18,
+        14,
+        24,
+        18,
+        26,
+        16,
+        24,
+        18,
+        22
+      ],
+      "wip_holding_usd_per_wafer_shift": 3.8,
+      "fg_holding_usd_per_wafer_shift": 5.6
+    },
+    {
+      "product_id": "SRAM_3N",
+      "reticle_id": "RET_EUV1",
+      "initial_wip_wafers": 36,
+      "initial_fg_wafers": 42,
+      "end_safety_stock_wafers": 20,
+      "demand_wafers": [
+        12,
+        18,
+        14,
+        20,
+        14,
+        18,
+        16,
+        20,
+        14
+      ],
+      "wip_holding_usd_per_wafer_shift": 3.2,
+      "fg_holding_usd_per_wafer_shift": 4.8
+    },
+    {
+      "product_id": "GPU_HBM",
+      "reticle_id": "RET_EUV2",
+      "initial_wip_wafers": 42,
+      "initial_fg_wafers": 46,
+      "end_safety_stock_wafers": 26,
+      "demand_wafers": [
+        14,
+        16,
+        22,
+        18,
+        24,
+        18,
+        22,
+        18,
+        24
+      ],
+      "wip_holding_usd_per_wafer_shift": 5.0,
+      "fg_holding_usd_per_wafer_shift": 7.4
+    },
+    {
+      "product_id": "AUTO_MCU",
+      "reticle_id": "RET_DUV1",
+      "initial_wip_wafers": 32,
+      "initial_fg_wafers": 38,
+      "end_safety_stock_wafers": 20,
+      "demand_wafers": [
+        10,
+        16,
+        14,
+        18,
+        14,
+        18,
+        14,
+        18,
+        14
+      ],
+      "wip_holding_usd_per_wafer_shift": 2.9,
+      "fg_holding_usd_per_wafer_shift": 4.3
+    },
+    {
+      "product_id": "MODEM_5G",
+      "reticle_id": "RET_EUV2",
+      "initial_wip_wafers": 36,
+      "initial_fg_wafers": 40,
+      "end_safety_stock_wafers": 20,
+      "demand_wafers": [
+        12,
+        16,
+        14,
+        18,
+        16,
+        20,
+        14,
+        18,
+        16
+      ],
+      "wip_holding_usd_per_wafer_shift": 3.6,
+      "fg_holding_usd_per_wafer_shift": 5.2
+    }
+  ]
+}

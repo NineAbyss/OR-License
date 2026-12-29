@@ -182,7 +182,9 @@ undisclosable:
   - "Any directly executable mathematical model code"
 ```
 
-`simulator/interaction/ledger.json` lists the facts the client may disclose. For each question, the simulator selects matching facts and answers only with their answer units:
+The response model uses `client_persona` and `client_background` to adopt the client's voice, terminology and responsibilities. Keep these fields focused on the role. Put business rules, numerical parameters and formulas in the brief or ledger. The fact selector does not receive the profile. Older tasks with neither field use the generic client role.
+
+`simulator/interaction/ledger.json` lists the facts the client may disclose. For each question, the response model may use the brief and the authorized answer units. A detail in the profile alone does not authorize disclosure.
 
 ```json
 {

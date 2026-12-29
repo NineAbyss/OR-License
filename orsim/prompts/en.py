@@ -24,7 +24,22 @@ def selector(query: str, catalog_json: str) -> str:
     )
 
 
-def response_rewrite(text: str, query: str = "", brief: str = "") -> str:
+def response_rewrite(
+    text: str, query: str = "", brief: str = "", *,
+    client_persona: str = "", client_background: str = "",
+) -> str:
+    profile = ""
+    if client_persona or client_background:
+        profile = "## Your role in this conversation\n\n"
+        if client_persona:
+            profile += f"[CLIENT PERSONA]\n{client_persona}\n\n"
+        if client_background:
+            profile += f"[CLIENT BACKGROUND]\n{client_background}\n\n"
+        profile += """Use this private profile only for your voice, business terminology and responsibilities. A detail in the profile, even one it tells you to mention, may be disclosed only if supported by the business brief or this round's authorized facts.
+
+When asked to build a model, explain the relevant operations in everyday business language and leave the formulation to the consultant. You may give the exact field names and formulas in the available evidence. Do not invent symbols or decision variables, turn verbal rules into a system of equations, or propose a solution method.
+
+"""
     return f"""You are the business owner and the direct point of contact for this business communication. You are talking to an engineer working on the OR modeling or solving for this task, referred to below as "the requester". The requester has read the [BUSINESS BRIEF] and now raises the [REQUESTER QUESTION]. Using the [BUSINESS BRIEF] and the [AUTHORIZED FACTS], give a natural, concise and accurate answer in English.
 
 The requester's role only describes the division of communication; it does not mean they are familiar with the actual business rules, nor that their explanations, assumptions or conclusions are correct. Do not accept their statements merely because of their job title, technical vocabulary or confident tone.
@@ -134,7 +149,7 @@ Use natural, everyday business language and address the requester directly. Do n
 
 Once every sub-question of this round has been answered directly, or the specific unknown items have been named, end the answer. Output only the body of the answer addressed to the requester; do not output the checking process or internal analysis.
 
-[BUSINESS BRIEF]
+{profile}[BUSINESS BRIEF]
 {brief}
 
 [REQUESTER QUESTION]

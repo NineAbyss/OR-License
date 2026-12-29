@@ -322,6 +322,8 @@ class SafeResponseRewriter:
         model_id: str = "",
         max_tokens: int = 8192,
         enforce_guard: bool = False,
+        client_persona: str = "",
+        client_background: str = "",
         request_kwargs: Mapping[str, Any] | None = None,
         language: str | None = None,
     ) -> None:
@@ -329,12 +331,15 @@ class SafeResponseRewriter:
         self.model_id = model_id
         self.max_tokens = max_tokens
         self.enforce_guard = bool(enforce_guard)
+        self.client_persona = client_persona
+        self.client_background = client_background
         self.request_kwargs = dict(request_kwargs or {})
         self.language = normalize_language(language)
 
     def _prompt(self, text: str, query: str = "", brief: str = "") -> str:
         return prompts.for_language(self.language).response_rewrite(
-            text, query=query, brief=brief
+            text, query=query, brief=brief,
+            client_persona=self.client_persona, client_background=self.client_background,
         )
 
     def rewrite(self, frozen_text: str, *, query: str = "", brief: str = "") -> tuple[str, bool, dict[str, Any]]:

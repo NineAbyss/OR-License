@@ -69,6 +69,15 @@ def _read_config(path: Path) -> dict[str, Any]:
     return value
 
 
+def _profile_text(config: Mapping[str, Any], field: str) -> str:
+    value = config.get(field)
+    if value is None:
+        return ""
+    if not isinstance(value, str):
+        raise ValueError(f"simulator_config.yaml field {field} must be a string")
+    return value.strip()
+
+
 class Simulator:
 
     environment_type = ENVIRONMENT_TYPE
@@ -150,6 +159,8 @@ class Simulator:
         rewriter = (
             SafeResponseRewriter(
                 response_client, model_id=selected_response_model,
+                client_persona=_profile_text(config, "client_persona"),
+                client_background=_profile_text(config, "client_background"),
                 max_tokens=min(
                     int(response_max_tokens) if response_max_tokens is not None
                     else int(response_cfg.get("max_tokens", 8192)), int(max_tokens),
